@@ -8,5 +8,5 @@ Recipe:
 0 1 0  
 0 0 0  
 
-0 - Any Wooden Planks
+0 - Any Wooden Planks  
 1 - Any Logs
